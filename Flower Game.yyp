@@ -43,7 +43,6 @@
     {"id":{"name":"spr_Night","path":"sprites/spr_Night/spr_Night.yy",},},
     {"id":{"name":"spr_Rain","path":"sprites/spr_Rain/spr_Rain.yy",},},
     {"id":{"name":"spr_WaterBar","path":"sprites/spr_WaterBar/spr_WaterBar.yy",},},
-    {"id":{"name":"Sprite12","path":"sprites/Sprite12/Sprite12.yy",},},
     {"id":{"name":"SpriteSheet_Wall","path":"sprites/SpriteSheet_Wall/SpriteSheet_Wall.yy",},},
     {"id":{"name":"Walls","path":"tilesets/Walls/Walls.yy",},},
   ],
