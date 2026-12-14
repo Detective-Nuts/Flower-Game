@@ -1,0 +1,1 @@
+x = obj_Night.x + Xoffset + 1400;
